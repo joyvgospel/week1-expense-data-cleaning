@@ -1,0 +1,19 @@
+transaction_id,date,category,description,amount
+TXN001,2026-11-01,Food,Groceries,1250.0
+TXN002,2026-11-02,Travel,Bus pass,500.0
+TXN003,2026-11-03,Utilities,Electricity bill,1800.0
+TXN004,2026-11-04,Food,Restaurant,650.0
+TXN005,2026-11-05,Education,Books,1200.0
+TXN006,2026-11-06,Travel,Auto fare,250.0
+TXN007,2026-11-07,Shopping,Clothes,2200.0
+TXN008,2026-11-08,Utilities,Internet,799.0
+TXN009,2026-11-09,Food,Snacks,250.0
+TXN010,2026-11-10,Education,Course fee,3000.0
+TXN011,2026-11-11,Travel,Train ticket,500.0
+TXN012,2026-11-12,Shopping,,950.0
+TXN013,2026-11-13,Food,,800.0
+TXN014,2026-11-14,Utilities,Water bill,
+TXN015,2026-11-15,Education,Stationery,400.0
+TXN016,2026-11-16,Food,Groceries,1250.0
+TXN002,2026-11-02,Travel,Bus pass,500.0
+TXN017,2026-11-17,,Uncategorised expense,300.0

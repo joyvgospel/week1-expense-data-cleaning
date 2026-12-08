@@ -1,0 +1,24 @@
+WEEK 1 EXPENSE DATA CLEANING SUMMARY
+====================================
+Input rows: 18
+Missing cells before cleaning: 4
+Repeated transaction IDs removed: 1
+Rows removed for missing essential fields: 2
+Rows removed for invalid date or non-positive amount: 0
+Missing descriptions filled as 'Unspecified': 2
+Output rows: 15
+Missing cells after cleaning: 0
+
+Cleaning policy:
+- Transaction ID is the unique transaction key; keep the first occurrence.
+- Rows missing transaction ID, date, category, or amount are excluded.
+- Invalid dates and non-positive amounts are excluded.
+- Missing optional descriptions are filled with 'Unspecified'.
+- Identical amounts with different transaction IDs are retained.
+
+Category totals:
+- Education: 4600.00
+- Food: 4200.00
+- Shopping: 3150.00
+- Utilities: 2599.00
+- Travel: 1250.00
