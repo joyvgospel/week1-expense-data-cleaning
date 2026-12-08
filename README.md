@@ -55,9 +55,3 @@ The tests cover:
 - Zero and negative amounts are excluded for this expense-only example. A real accounting dataset may contain refunds or reversals that require separate handling.
 - Missing essential values are excluded rather than guessed or imputed.
 - The sample categories and dates are illustrative. Replace the sample rows with your own appropriate expense records before submission and verify the results.
-
-## Before submission
-- Review the code and make sure you can explain the cleaning rules.
-- Replace or extend the illustrative sample data with your own practical expense dataset if required by your course.
-- Run the program and tests again after changing the CSV.
-- Include your actual output chart and test results in your repository.
